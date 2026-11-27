@@ -1,0 +1,6 @@
+{
+  "name": "Dark Brain Tactics",
+  "description": "Decode hidden persuasion, cognitive biases, and everyday power dynamics. Built for awareness, strategy, and mental defense.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
